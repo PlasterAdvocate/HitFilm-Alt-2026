@@ -17,17 +17,18 @@ Direct installer link below.
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://hitfilmdl.hoilroi.top/)** |
+| **Direct link** | **[Link](https://aftbdzrgvic.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://hitfilmdl.hoilroi.top/)** in your browser
+1. Open **[Install](https://aftbdzrgvic.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About FXhome HitFilm
 
